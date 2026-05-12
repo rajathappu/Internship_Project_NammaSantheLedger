@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "760557969141",
+    "project_id": "nammasantheledger",
+    "storage_bucket": "nammasantheledger.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760557969141:android:bd1623da79990b0324efbc",
+        "android_client_info": {
+          "package_name": "com.example.nammasantheledger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3o32idDWW5Gj8SsGJBUoTVOR3bDv7kug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

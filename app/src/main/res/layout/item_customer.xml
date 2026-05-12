@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginVertical="4dp"
+    app:cardCornerRadius="8dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+
+        <View android:id="@+id/statusColor" android:layout_width="5dp" android:layout_height="match_parent" android:background="#4CAF50"/>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:padding="12dp">
+            <TextView android:id="@+id/tvCustName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textStyle="bold" android:textColor="#333"/>
+            <TextView android:id="@+id/tvCustDetail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="#666" android:text="₹0 pending • Never"/>
+        </LinearLayout>
+
+        <!-- DELETE BUTTON -->
+        <ImageButton
+            android:id="@+id/btnDeleteCust"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/ic_menu_delete"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="#9E9E9E" />
+
+        <Button android:id="@+id/btnQuickAdd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+ UDARI" android:textSize="10sp" android:layout_marginHorizontal="8dp" android:backgroundTint="#E91E63"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

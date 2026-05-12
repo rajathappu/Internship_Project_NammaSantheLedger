@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Setup Your Shop"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#6200EE"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- IMPORTANT: Check these IDs -->
+        <EditText android:id="@+id/etRegName" android:layout_width="match_parent" android:layout_height="55dp" android:hint="Owner Name" android:layout_marginBottom="12dp" android:inputType="textPersonName"/>
+        <EditText android:id="@+id/etRegShop" android:layout_width="match_parent" android:layout_height="55dp" android:hint="Shop Name" android:layout_marginBottom="12dp"/>
+        <EditText android:id="@+id/etRegPhone" android:layout_width="match_parent" android:layout_height="55dp" android:hint="Phone Number" android:inputType="phone" android:layout_marginBottom="12dp"/>
+        <EditText android:id="@+id/etRegVillage" android:layout_width="match_parent" android:layout_height="55dp" android:hint="Village/Town" android:layout_marginBottom="12dp"/>
+        <EditText android:id="@+id/etRegPin" android:layout_width="match_parent" android:layout_height="55dp" android:hint="Set 4-Digit PIN" android:inputType="numberPassword" android:maxLength="4" android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="CREATE ACCOUNT"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"/>
+    </LinearLayout>
+</ScrollView>

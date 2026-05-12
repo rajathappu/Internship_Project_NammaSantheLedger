@@ -1,0 +1,43 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <!-- Header Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/headerCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="#6200EE"
+        app:cardCornerRadius="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+            <TextView android:id="@+id/tvDetName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFF" android:textSize="24sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvDetPhone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#DDD" android:textSize="14sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TOTAL PENDING" android:layout_marginTop="20dp" android:textColor="#BBB" android:textSize="10sp"/>
+            <TextView android:id="@+id/tvDetBalance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹ 0.0" android:textColor="#FFF" android:textSize="32sp" android:textStyle="bold" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView android:id="@+id/tvHistoryLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/headerCard" android:text="TRANSACTION HISTORY" android:padding="16dp" android:textStyle="bold" android:textColor="#666" android:textSize="12sp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvHistory"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tvHistoryLabel"
+        android:layout_above="@+id/actionLayout"/>
+
+    <!-- Bottom Actions -->
+    <LinearLayout
+        android:id="@+id/actionLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:padding="8dp">
+        <Button android:id="@+id/btnDetUdari" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:text="+ UDARI" android:backgroundTint="#E91E63" android:layout_margin="4dp"/>
+        <Button android:id="@+id/btnDetPaid" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:text="PAID" android:backgroundTint="#4CAF50" android:layout_margin="4dp"/>
+        <Button android:id="@+id/btnDetRemind" android:layout_width="wrap_content" android:layout_height="60dp" android:text="SMS" android:backgroundTint="#6200EE" android:layout_margin="4dp"/>
+    </LinearLayout>
+</RelativeLayout>
